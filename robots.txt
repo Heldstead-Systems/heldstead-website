@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heldstead-systems.github.io/heldstead-website/sitemap.xml
