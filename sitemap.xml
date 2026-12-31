@@ -1,21 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://heldstead-systems.github.io/heldstead-website/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://heldstead-systems.github.io/heldstead-website/privacy.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://heldstead-systems.github.io/heldstead-website/terms.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/services.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/automation.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/websites.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/seo.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/pricing.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/work.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/about.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/contact.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/privacy.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://heldstead-systems.github.io/heldstead-website/terms.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
