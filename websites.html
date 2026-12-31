@@ -6,9 +6,10 @@
 <title>Websites with automation and standalone websites | Heldstead Systems</title>
 <meta name="description" content="Websites with automation built in from R7,500, a free basic site with automation if you have no website yet, and standalone websites from R2,500. Built mobile-first.">
 <meta name="author" content="Yasheel Naidoo, Heldstead Systems">
-<meta name="theme-color" content="#0e1720">
+<meta name="theme-color" content="#0E1F33">
 <link rel="canonical" href="https://heldstead-systems.github.io/heldstead-website/websites.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Barlow-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/visuals.css">
 <link rel="stylesheet" href="assets/pages.css">
@@ -24,7 +25,7 @@
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html" aria-label="Heldstead Systems, home"><span class="brand-mark" aria-hidden="true">HS</span><span>Heldstead Systems</span></a>
+    <a class="brand" href="index.html" aria-label="Heldstead Systems, home"><span class="brand-tile" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="bt-bg" width="100" height="100" rx="22"/><rect class="bt-bar" x="24" y="26" width="9" height="48" rx="4.5"/><rect class="bt-bar" x="67" y="26" width="9" height="48" rx="4.5"/><rect class="bt-cross" x="29" y="45" width="42" height="9"/></svg></span><span class="brand-word" aria-hidden="true"><b>HELDSTEAD</b><i>SYSTEMS</i></span></a>
     <nav class="nav" aria-label="Main">
       <a href="services.html" aria-current="page">Services</a>
       <a href="pricing.html">Pricing</a>
@@ -32,7 +33,7 @@
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="btn btn-accent btn-sm top-cta" href="https://wa.me/27624127688?text=Hi%20Heldstead%20Systems%2C%20I%20want%20to%20talk%20about%20an%20automation%20system%20for%20my%20business." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-accent btn-sm top-cta" href="https://wa.me/27624127688" target="_blank" rel="noopener">WhatsApp</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav"><i aria-hidden="true"></i>Menu</button>
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile" hidden>
@@ -42,7 +43,7 @@
       <a href="work.html">Work</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="btn btn-accent" href="https://wa.me/27624127688?text=Hi%20Heldstead%20Systems%2C%20I%20want%20to%20talk%20about%20an%20automation%20system%20for%20my%20business." target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <a class="btn btn-accent" href="https://wa.me/27624127688" target="_blank" rel="noopener">Message me on WhatsApp</a>
     </div>
   </nav>
 </header>
@@ -59,32 +60,34 @@
 
 <section class="section" style="padding-top:clamp(1.5rem,3vw,2.5rem);border-top:0">
   <div class="wrap">
-    <div class="devices reveal" aria-label="Example website on a laptop and on a phone">
+    <div class="devices reveal" aria-label="Sample website on a laptop and on a phone">
       <div class="laptop">
-        <div class="shot mk is-light" style="box-shadow:none;border:0">
-          <div class="shot-bar"><i></i><i></i><i></i><span>service-demos / sa · Coastal Plumbing &amp; Electrical</span></div>
-          <div class="mk-nav"><b>Coastal Plumbing &amp; Electrical</b><span>Services</span><span>Areas</span><span>Quote</span></div>
+        <div class="shot mk" style="box-shadow:none;border:0">
+          <div class="shot-bar"><i></i><i></i><i></i><span>sample · Northfield Electrical</span></div>
+          <div class="mk-nav"><b>Northfield Electrical</b><span>Services</span><span>Areas</span><span>Quote</span></div>
           <div class="mk-hero">
+            <span class="mk-tag">Sample build</span>
             <p class="mk-kick">Durban North · 24 hours</p>
             <p class="mk-h">A burst geyser? <em>Answered now.</em></p>
             <p class="mk-p">Send a photo and your suburb. Get a call-out window and a firm quote on WhatsApp.</p>
             <span class="mk-btn">Get a quote on WhatsApp</span>
+            <span class="mk-badge">Sample built by Heldstead Systems</span>
           </div>
           <div class="mk-strip"><div><b>Geysers</b><span>Same day</span></div><div><b>DB boards</b><span>Certified</span></div><div><b>Leaks</b><span>After hours</span></div></div>
         </div>
       </div>
       <div class="phone-mini">
-        <div class="shot mk" style="--m-bg:#0b2b3d;--m-paper:#f3ede0;--m-accent:#c8872b;--m-ink:#0b2b3d;box-shadow:none;border:0">
-          <div class="mk-nav"><b>Kingfisher</b><span>Shop</span></div>
+        <div class="shot mk alt" style="box-shadow:none;border:0">
+          <div class="mk-nav"><b>Cedarline</b><span>Quote</span></div>
           <div class="mk-hero">
-            <p class="mk-kick">Bait and tackle</p>
-            <p class="mk-h">Gear before <em>the tide.</em></p>
-            <span class="mk-btn">Order on WhatsApp</span>
+            <p class="mk-kick">Portland, OR</p>
+            <p class="mk-h">Leak? <em>Answered now.</em></p>
+            <span class="mk-btn">Get an estimate</span>
           </div>
         </div>
       </div>
     </div>
-    <p class="muted" style="font-size:.82rem;margin-top:.75rem">Mockups drawn from two of my live demos. The real pages are on the <a href="work.html">work page</a>.</p>
+    <p class="muted" style="font-size:.82rem;margin-top:.75rem">Sample builds drawn in CSS with invented business names. No real business is shown. More samples are on the <a href="work.html#samples">work page</a>.</p>
   </div>
 </section>
 
@@ -134,7 +137,7 @@
   </div>
 </section>
 
-<section class="section" style="background:var(--paper-2)">
+<section class="section" style="background:var(--wash)">
   <div class="wrap split wide-l">
     <div class="stack reveal">
       <p class="eyebrow"><b>How it works</b> From message to launch</p>
@@ -195,8 +198,8 @@
       <p>Send me the link and tell me what you want it to do.</p>
     </div>
     <div class="cta-actions">
-      <a class="btn btn-accent" href="https://wa.me/27624127688?text=Hi%20Heldstead%20Systems%2C%20I%20want%20to%20talk%20about%20an%20automation%20system%20for%20my%20business." target="_blank" rel="noopener">Message me on WhatsApp</a>
-      <a class="btn btn-on-dark" href="work.html">See live demos</a>
+      <a class="btn btn-accent" href="https://wa.me/27624127688" target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <a class="btn btn-on-dark" href="work.html">See the work</a>
     </div>
   </div>
 </section>
@@ -206,7 +209,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <p class="foot-brand">Heldstead Systems</p>
+        <a class="brand" href="index.html" aria-label="Heldstead Systems, home"><span class="brand-tile" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="bt-bg" width="100" height="100" rx="22"/><rect class="bt-bar" x="24" y="26" width="9" height="48" rx="4.5"/><rect class="bt-bar" x="67" y="26" width="9" height="48" rx="4.5"/><rect class="bt-cross" x="29" y="45" width="42" height="9"/></svg></span><span class="brand-word" aria-hidden="true"><b>HELDSTEAD</b><i>SYSTEMS</i></span></a>
         <p class="foot-tag">More enquiries answered. More jobs booked.</p>
         <p>Yasheel Naidoo, sole proprietor. KwaZulu-Natal, South Africa.</p>
         <p><a href="mailto:heldstead08@gmail.com">heldstead08@gmail.com</a><br><a href="https://wa.me/27624127688" target="_blank" rel="noopener">WhatsApp +27 62 412 7688</a></p>
@@ -227,6 +230,7 @@
       <div>
         <h4>More</h4>
         <ul>
+          <li><a href="pricing.html#resources">Resources on Gumroad</a></li>
           <li><a href="privacy.html">Privacy Policy</a></li>
           <li><a href="terms.html">Terms of Service</a></li>
           <li><a href="https://instagram.com/heldstead_systems" target="_blank" rel="noopener">Instagram @heldstead_systems</a></li>
