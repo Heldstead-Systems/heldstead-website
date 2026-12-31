@@ -57,12 +57,12 @@
   var log = document.getElementById("chat-log");
   if (log) {
     var script = [
-      { who: "in", text: "Hi, do you have the 4000 size reel in stock?", wait: 1300 },
-      { who: "out", text: "Yes, 2 left. Reply 1 to reserve one.", wait: 1500, type: 1000 },
+      { who: "in", text: "Hi, my geyser is leaking. Can you come out today?", wait: 1300 },
+      { who: "out", text: "Yes. I can book Thursday between 10:00 and 12:00. Reply 1 to confirm.", wait: 1600, type: 1100 },
       { who: "in", text: "1", wait: 1000 },
-      { who: "out", text: "Reserved for you. Collection Thursday at 10:00?", wait: 1600, type: 1100 },
+      { who: "out", text: "Booked for Thursday, 10:00. I will send a reminder the day before.", wait: 1700, type: 1200 },
       { who: "in", text: "Perfect, thanks.", wait: 1100 },
-      { who: "sys", text: "Order written to the customer sheet. Alert sent to your phone.", wait: 3200 }
+      { who: "sys", text: "Job written to the customer sheet. Alert sent to your phone.", wait: 3200 }
     ];
     var typing = document.getElementById("chat-typing");
     var replay = document.getElementById("chat-replay");
@@ -94,6 +94,7 @@
         t += m.wait;
       });
       timers.push(window.setTimeout(function () {
+        log.querySelectorAll(".bub").forEach(function (b) { b.classList.remove("is-on"); });
         timers.push(window.setTimeout(run, 400));
       }, t));
     };
@@ -145,7 +146,9 @@
       outDepRow.hidden = once <= 0;
       outMonRow.hidden = mon <= 0;
       outUsdRow.hidden = usd <= 0;
-      if (once > 0) outDep.textContent = zar(Math.round(once / 2)) + " to start, " + zar(once - Math.round(once / 2)) + " at launch";
+      if (once > 0) {
+        outDep.textContent = zar(Math.round(once / 2)) + " to start, " + zar(once - Math.round(once / 2)) + " at launch";
+      }
       if (mon > 0) outMon.textContent = zar(mon) + " a month";
       if (usd > 0) outUsd.textContent = "From $" + usd.toLocaleString("en-US") + " once off, plus a small per-booking fee";
       outSay.textContent = chosen.length
