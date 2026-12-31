@@ -126,7 +126,7 @@
     var outDepRow = est.querySelector('[data-row="deposit"]');
     var outMonRow = est.querySelector('[data-row="monthly"]');
     var outUsdRow = est.querySelector('[data-row="usd"]');
-    var zar = function (n) { return "R" + n.toLocaleString("en-ZA"); };
+    var zar = function (n) { return "R" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
     var calc = function () {
       var once = 0, mon = 0, usd = 0, chosen = [];
       boxes.forEach(function (b) {
