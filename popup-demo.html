@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Popup System demo | Heldstead Systems</title>
+<meta name="description" content="A working demo of the Lead Popup System from Heldstead Systems. A two-step pop-up that asks who the info is for and how to send it. The demo sends and saves nothing.">
+<meta name="author" content="Yasheel Naidoo, Heldstead Systems">
+<meta name="theme-color" content="#0E1F33">
+<link rel="canonical" href="https://heldstead-systems.github.io/heldstead-website/popup-demo.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Barlow-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/visuals.css">
+<link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="assets/popup.css">
+<script>document.documentElement.classList.add("js");</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heldstead Systems">
+<meta property="og:title" content="Lead Popup System demo | Heldstead Systems">
+<meta property="og:description" content="A two-step pop-up that asks two questions and sends a code or a follow-up. This demo sends nothing.">
+<meta property="og:url" content="https://heldstead-systems.github.io/heldstead-website/popup-demo.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Heldstead Systems, home"><span class="brand-tile" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="bt-bg" width="100" height="100" rx="22"/><rect class="bt-bar" x="24" y="26" width="9" height="48" rx="4.5"/><rect class="bt-bar" x="67" y="26" width="9" height="48" rx="4.5"/><rect class="bt-cross" x="29" y="45" width="42" height="9"/></svg></span><span class="brand-word" aria-hidden="true"><b>HELDSTEAD</b><i>SYSTEMS</i></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-accent btn-sm top-cta" href="https://wa.me/27624127688" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav"><i aria-hidden="true"></i>Menu</button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile" hidden>
+    <div class="wrap">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-accent" href="https://wa.me/27624127688" target="_blank" rel="noopener">Message me on WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><b>Demo</b> Lead Popup System</p>
+    <h1>See the Lead Popup System work. <em>This demo sends nothing.</em></h1>
+    <p class="lead">A pop-up asks two short questions and sends a code or a follow-up. The demo on this page is the same pop-up, but it does not send or save anything.</p>
+    <p class="head-meta"><span>Free inside any website plus automation build</span><span>From R2,500 once off</span><span>Works on a phone</span></p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(1.5rem,3vw,2.5rem);border-top:0">
+  <div class="wrap split wide-l">
+    <div class="stack reveal">
+      <p class="eyebrow"><b>How it works</b> Two steps</p>
+      <h2 class="h-serif">Two questions. <em>Then a code or a follow-up.</em></h2>
+      <ol class="steps-list">
+        <li><span class="n">01</span><div><h3>Who is this for?</h3><p>The visitor picks one of four answers: Me, My business, A friend, or Just looking.</p></div></li>
+        <li><span class="n">02</span><div><h3>How should we send the info?</h3><p>The visitor picks WhatsApp or email. Then the info goes out with a code or a follow-up.</p></div></li>
+        <li><span class="n">03</span><div><h3>Or they decline</h3><p>A small link closes the pop-up: "No thanks, I'd rather pay full price".</p></div></li>
+      </ol>
+      <p class="muted">The pop-up works with a keyboard. Press Escape to close it. Free inside any website plus automation build. On its own it is from R2,500 once off.</p>
+      <div class="hero-actions">
+        <button class="btn btn-ink" type="button" id="popup-open">Open the pop-up demo</button>
+        <a class="btn btn-line" href="services.html#lead-popup">See the Lead Popup System</a>
+      </div>
+      <p class="muted" id="popup-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="stack reveal d1">
+      <div class="block">
+        <h3>What the demo does</h3>
+        <ul>
+          <li>Shows the two steps on a full screen pop-up</li>
+          <li>Closes with Escape, the decline link, or the close button</li>
+          <li>Uses no names, numbers or real customer details</li>
+          <li>Sends nothing and saves nothing</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Privacy</h3>
+        <ul>
+          <li>The demo saves no answers. Nothing leaves your browser.</li>
+          <li>On a live build, the answers go only to the business's WhatsApp or email.</li>
+          <li>Read the <a href="privacy.html">Privacy Policy</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="wrap cta-in">
+    <div>
+      <p class="eyebrow"><b>Next</b> Contact</p>
+      <h2 id="cta-title" style="margin-top:.8rem">Want this pop-up on <em>your site?</em></h2>
+      <p>Tell me what you want to ask visitors. I will tell you what it costs and how it fits.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-accent" href="https://wa.me/27624127688" target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <a class="btn btn-on-dark" href="pricing.html#lead-popup">See the price</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Heldstead Systems, home"><span class="brand-tile" aria-hidden="true"><svg viewBox="0 0 100 100"><rect class="bt-bg" width="100" height="100" rx="22"/><rect class="bt-bar" x="24" y="26" width="9" height="48" rx="4.5"/><rect class="bt-bar" x="67" y="26" width="9" height="48" rx="4.5"/><rect class="bt-cross" x="29" y="45" width="42" height="9"/></svg></span><span class="brand-word" aria-hidden="true"><b>HELDSTEAD</b><i>SYSTEMS</i></span></a>
+        <p class="foot-tag">More enquiries answered. More jobs booked.</p>
+        <p>Yasheel Naidoo, sole proprietor. KwaZulu-Natal, South Africa.</p>
+        <p><a href="mailto:heldstead08@gmail.com">heldstead08@gmail.com</a><br><a href="https://wa.me/27624127688" target="_blank" rel="noopener">WhatsApp +27 62 412 7688</a></p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="automation.html">Automation systems</a></li>
+          <li><a href="websites.html">Websites</a></li>
+          <li><a href="seo.html">SEO and marketing</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="popup-demo.html">Lead pop-up demo</a></li>
+          <li><a href="pricing.html#resources">Resources on Gumroad</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="https://instagram.com/heldstead_systems" target="_blank" rel="noopener">Instagram @heldstead_systems</a></li>
+          <li><a href="https://github.com/Heldstead-Systems" target="_blank" rel="noopener">GitHub Heldstead-Systems</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="strong">Opt out of messages: reply STOP on WhatsApp or email <a href="mailto:heldstead08@gmail.com">heldstead08@gmail.com</a> and I will stop, and keep your details on a do-not-contact list.</p>
+      <p>Prices in South African rand, valid from 31 December 2026. International clients are quoted per job in their own currency.</p>
+      <p>WhatsApp is a trademark of Meta Platforms, Inc. Heldstead Systems is not affiliated with or endorsed by Meta.</p>
+      <p>&copy; 2026 Heldstead Systems. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="popup" id="lead-popup" hidden>
+  <div class="popup-card" role="dialog" aria-modal="true" aria-labelledby="pop-title" tabindex="-1">
+    <p class="popup-eyebrow">Lead Popup System <span>Demo</span></p>
+
+    <div data-step="1">
+      <h2 id="pop-title">Who is this <em>for?</em></h2>
+      <p class="popup-soft">Pick one answer. This demo sends and saves nothing.</p>
+      <div class="popup-opts">
+        <button class="popup-opt" type="button" data-who="me">Me</button>
+        <button class="popup-opt" type="button" data-who="business">My business</button>
+        <button class="popup-opt" type="button" data-who="friend">A friend</button>
+        <button class="popup-opt" type="button" data-who="looking">Just looking</button>
+      </div>
+    </div>
+
+    <div data-step="2" hidden>
+      <h2>How should we <em>send the info?</em></h2>
+      <p class="popup-soft">Pick WhatsApp or email. This demo sends and saves nothing.</p>
+      <div class="popup-opts">
+        <button class="popup-opt" type="button" data-how="whatsapp">WhatsApp</button>
+        <button class="popup-opt" type="button" data-how="email">Email</button>
+      </div>
+    </div>
+
+    <div data-step="3" hidden>
+      <h2>That is the <em>demo.</em></h2>
+      <p>This demo sends nothing and saves nothing. On your site, the answers go to your WhatsApp or email, with a code or a follow-up.</p>
+      <div class="popup-actions">
+        <button class="btn btn-accent" type="button" data-close>Close the demo</button>
+        <a class="btn btn-line" href="contact.html">Ask about my site</a>
+      </div>
+    </div>
+
+    <button class="popup-decline" type="button" data-close>No thanks, I'd rather pay full price</button>
+    <p class="popup-consent">This demo saves no answers. On a live build, your answers are used only to send the info you ask for. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</div>
+
+<script src="assets/main.js" defer></script>
+<script src="assets/popup.js" defer></script>
+</body>
+</html>
